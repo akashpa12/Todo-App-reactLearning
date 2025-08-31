@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    background-color: #056679;
+    font-family: sans-serif;
+}
+
+.todo-container{
+    width: 350px;
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.input-sec{
+    background-color: #055565;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 5px 6px #00000066;
+}
+
+h1{
+    margin: 0;
+    margin-bottom: 15px;
+    color: #307987;
+}
+
+.input-sec input{
+    border-radius: 5px;
+    border: 1px solid #056679;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #055565;
+    outline: none;
+    color: #08869e;
+}
+
+input::placeholder{
+    color: #08869e;
+}
+
+ul{
+    text-align: left;
+    padding: 0;
+}
+
+ul li{
+    list-style: none;
+    background-color: #055565;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    color: #08869e;
+    box-shadow:  0 7px 6px #0000003b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul li i{
+    cursor: pointer;
+}
+
+.edit-input{
+    color: #08869e;
+    background-color: #055565;
+    outline: none;
+    border: 1px solid #056679;
+}
+
+.edit-input::placeholder{
+    color: #08869e;
+}
+
+.save-btn{
+    background-color: #055565;
+    color: #08869e;
+    outline: none;
+    border: 1px solid #056679;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+
+.save-btn:hover{
+    background-color:  #055565;
+    transform: scale(1.05);
+}
+
+
